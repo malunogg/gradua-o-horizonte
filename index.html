@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil do Aluno | Instituto Horizonte Educacional</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #2f5d62;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #1f3d40;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #2f5d62;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .perfil-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 14px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .perfil-item span {
+      font-weight: bold;
+    }
+
+    /* FREQUÊNCIA */
+    .barra-container {
+      background-color: #e0e0e0;
+      border-radius: 20px;
+      overflow: hidden;
+      width: 60%;
+      height: 20px;
+    }
+
+    .barra-frequencia {
+      height: 100%;
+      width: 75.2%;
+      background-color: #2f5d62;
+    }
+
+    .frequencia-texto {
+      font-weight: bold;
+      color: #2f5d62;
+      margin-left: 10px;
+    }
+
+    footer {
+      background-color: #2f5d62;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Instituto Horizonte Educacional</h1>
+  <p>Área do Aluno — Pós-graduação</p>
+</header>
+
+<nav>
+  <a href="index.html">Institucional</a>
+  <a href="perfil.html">Perfil do Aluno</a>
+</nav>
+
+<section>
+  <h2>Perfil Acadêmico do Discente</h2>
+
+  <div class="perfil-item">
+    <span>Nome completo:</span>
+    <div>Rosineide Bispo de Jesus</div>
+  </div>
+
+  <div class="perfil-item">
+    <span>Matrícula:</span>
+    <div>111.4829.376-92</div>
+  </div>
+
+  <div class="perfil-item">
+    <span>CPF:</span>
+    <div>960.516.635-68</div>
+  </div>
+
+  <div class="perfil-item">
+    <span>Data de nascimento:</span>
+    <div>09/08/1970</div>
+  </div>
+
+  <div class="perfil-item">
+    <span>Frequência:</span>
+    <div style="display: flex; align-items: center;">
+      <div class="barra-container">
+        <div class="barra-frequencia"></div>
+      </div>
+      <div class="frequencia-texto">75,2%</div>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 — Instituto Horizonte Educacional  
+  <br>
+  Dados simulados para fins acadêmicos.
+</footer>
+
+</body>
+</html>
